@@ -13,3 +13,8 @@ Downloads:
 1. Git client
 https://git-scm.com/download/win 
  --Download GIT client from the above URL.
+
+
+2.Or you can download Git desktop version from this URL
+https://desktop.github.com/
+
